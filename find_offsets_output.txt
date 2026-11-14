@@ -1,0 +1,7 @@
+78 participants whose ISI column equals the stream at one offset (every row); 0 with more than one solution
+  MOESM2: 19 participants matched in full
+  MOESM3: 20 participants matched in full
+  MOESM6: 19 participants matched in full
+  MOESM7: 20 participants matched in full
+  MOESM9: 19 participants with no full match; best partial match 10 rows of 96
+  MOESM10: 20 participants with no full match; best partial match 8 rows of 60
