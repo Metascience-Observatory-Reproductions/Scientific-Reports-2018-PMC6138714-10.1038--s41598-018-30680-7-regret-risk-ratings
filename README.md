@@ -164,3 +164,7 @@ cd rngdetect_replay_kit && python replay.py && octave --no-gui --quiet replay.m
 ```
 
 **Funding stated** (Acknowledgements). "N.D.W. was supported by the University of Birmingham, J.L. by the Ministry of Science and Technology of China (2015CB559200) and National Science foundation of China (Projects 31322022 and 31371019), B.B by a European Research Council starting grant (NEUROCODEC, #309865), and S.K. by a collaboration contract between UCL and NTT."
+
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
